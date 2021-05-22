@@ -1,0 +1,19 @@
+## Lista de Escenarios
+
+| Funcionalidad| Cantidad de escenario| Oráculo| Tipo de Datos| Herramienta|
+|-------|---------|------|--------|--------|
+|Crear página|10|Debe crear una página con el texto largo en el título y contenido generado al azar y verificar que la página fue guardada. Las reglas para generar dicho texto se ven en la siguiente imagen:|Apriori|Mockaroo|
+|Crear página|25|Debe crear una página con el texto que contenga secuencias de caracteres que normalmente causan problemas en un página (lo que en mockaroo definen como NastyText) en el título de las páginas y verificar que la página fue guardada. Las reglas para generar dicho texto se ven en la siguiente imagen:|Apriori|Mockaroo|
+|Crear página|25|Debe crear una página con el texto que contenga secuencias de caracteres que normalmente causan problemas en un página (lo que en mockaroo definen como NastyText) en el contenido de las páginas y verificar que la página fue guardada. Las reglas para generar dicho texto se ven en la siguiente imagen:|Apriori|Mockaroo|
+|Crear Página|1|Crear una página que el título tenga el mínimo de caracteres permitidos (1) y debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|
+|Crear Página|1|Crear una página que el título tenga menos del mínimo de caracteres permitidos (1) y no debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|
+|Crear Página|1|Crear una página que el título tenga el máximo de caracteres permitidos (2000) y debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|
+|Crear Página|1|Crear una página que el título tenga el máximo de caracteres permitidos más 1 (2001) y debe fallar guardarla en modo borrador (draft) |Aleatorio|faker|
+|Crear Página|1|Crear una página que el contenido tenga el mínimo de caracteres permitidos (1) y debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|
+|Crear Página|1|Crear una página que el contenido tenga menos del mínimo de caracteres permitidos (1) y no debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|
+|Crear Página|1|Crear una página que el título tenga un número de caracteres grande (10000) y debe permitir guardarla en modo borrador (draft). Este campo no tiene un límite máximo|Aleatorio|faker|
+
+## Total de escenarios por funcionalidad
+|Funcionalidad|Datos A-priori|Datos semialeatoreos|Datos Aleatoreos|Total|
+|-------|-------|-------|-------|-------|
+|Crear Página|60||7|67|
