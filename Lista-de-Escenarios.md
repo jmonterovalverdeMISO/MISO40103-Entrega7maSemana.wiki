@@ -32,3 +32,4 @@
 |Funcionalidad|Datos A-priori|Datos semialeatoreos|Datos Aleatoreos|Total|
 |-------|-------|-------|-------|-------|
 |Crear Página|60||12|72|
+|Crear Post|67|||67|
