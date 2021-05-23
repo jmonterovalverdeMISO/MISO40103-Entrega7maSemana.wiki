@@ -10,7 +10,7 @@
 |Crear Página|1|Crear una página que el título tenga el máximo en base de datos de caracteres permitidos (2000) y debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|-----|
 |Crear Página|1|Crear una página que el título tenga el máximo de caracteres permitidos en base de datos más 1 (2001) y debe fallar guardarla en modo borrador (draft) |Aleatorio|faker|[Error 2](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/2)|
 |Crear Página|1|Crear una página que el contenido tenga el mínimo de caracteres permitidos (1) y debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|-----|
-|Crear Página|1|Crear una página que el contenido tenga menos del mínimo de caracteres permitidos ( o sea vacío) y no debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|-----|
+|Crear Página|1|Crear una página que el contenido tenga menos del mínimo de caracteres permitidos ( o sea vacío) y no debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|[Error 1](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/1)|
 |Crear Página|1|Crear una página que el título tenga un número de caracteres grande (10000) y debe permitir guardarla en modo borrador (draft). Este campo no tiene un límite máximo|Aleatorio|faker|-----|
 |Crear Página|1|Crear una página con un URL en el contenido y debe permitir guardar la página en modo borrador (draft).|Aleatorio|faker|-----|
 |Crear Página|2|Crear una página con un URL de una imagen en el contenido y debe permitir guardar la página en modo borrador (draft).|Aleatorio|faker|-----|
