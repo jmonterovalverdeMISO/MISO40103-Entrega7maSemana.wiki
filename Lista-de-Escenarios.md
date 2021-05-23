@@ -16,6 +16,13 @@
 |Crear Página|1|Crear una página que el título tenga un número de caracteres grande (10000) y debe permitir guardarla en modo borrador (draft). Este campo no tiene un límite máximo|Aleatorio|faker|-----|
 |Crear Página|1|Crear una página con un URL en el contenido y debe permitir guardar la página en modo borrador (draft).|Aleatorio|faker|-----|
 |Crear Página|2|Crear una página con un URL de una imagen en el contenido y debe permitir guardar la página en modo borrador (draft).|Aleatorio|faker|-----|
+|Agendar publicación Post distintos formatos fecha|10|Crear un post con title y contenido aleatorio y agendar publicación del mismo con fecha en distintos formatos. Para esto se genera en Mockaroo distintas fechas con distintos formatos y combinarlos entre si. |A priori|Mockaroo|-----|
+|Agendar publicación Post distintos formatos tiempo|7|Crear un post con title y contenido aleatorio y agendar publicación del mismo con el campo de tiempo en distintos formatos. Para esto se genera en Mockaroo distintos time con distintos formatos y combinarlos entre si. |A priori|Mockaroo|-----|
+|Crear Post con contenido y title en distintos idiomas|10|Crear un draft de un post con title y contenido aleatorio verificando que se visualice de forma adecuada distintas formas y alfabetos. |A priori|Mockaroo|-----|
+|Crear Post con contenido Naughty|10|Debe crear un post con el texto que contenga secuencias de caracteres que normalmente causan problemas en un página (lo que en Mockaroo definen como NaughtyText) en el contenido de los posts y verificar que el post fue guardado. |A priori|Mockaroo|-----|
+|Crear Post con contenido y titulo alfanumérico y vacío|10|Debe crear un draft de post con el texto que contenga secuencias de caracteres tanto alfabéticos como numéricos y probabilidad de campos nulos. |A priori|Mockaroo|[4](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/4),[5](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/6)|
+|Crear Post con title Naughty|10|Debe crear un draft de post con el texto del title que contenga secuencias de caracteres tanto alfabéticos como numéricos y probabilidad de campos nulos. |A priori|Mockaroo|-----|
+|Crear Post con title con longitudes distintas de texto|10|Debe crear un draft de post con el texto del title que contenga secuencias de caracteres tanto alfabéticos como numéricos y probabilidad de campos nulos. |A priori|Mockaroo|-----|
 
 
 
