@@ -12,8 +12,10 @@
 |Crear Página|1|Crear una página que el contenido tenga el mínimo de caracteres permitidos (1) y debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|
 |Crear Página|1|Crear una página que el contenido tenga menos del mínimo de caracteres permitidos (1) y no debe permitir guardarla en modo borrador (draft) |Aleatorio|faker|
 |Crear Página|1|Crear una página que el título tenga un número de caracteres grande (10000) y debe permitir guardarla en modo borrador (draft). Este campo no tiene un límite máximo|Aleatorio|faker|
+|Crear Página|1|Crear una página con un URL en el contenido y debe permitir guardar la página en modo borrador (draft).|Aleatorio|faker|
+|Crear Página|21|Crear una página con un URL de una imagen en el contenido y debe permitir guardar la página en modo borrador (draft).|Aleatorio|faker|
 
 ## Total de escenarios por funcionalidad
 |Funcionalidad|Datos A-priori|Datos semialeatoreos|Datos Aleatoreos|Total|
 |-------|-------|-------|-------|-------|
-|Crear Página|60||7|67|
+|Crear Página|60||10|70|
