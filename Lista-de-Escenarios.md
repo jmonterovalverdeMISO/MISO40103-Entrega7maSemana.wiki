@@ -32,6 +32,7 @@
 ## Total de escenarios por funcionalidad
 |Funcionalidad|Datos A-priori|Datos semialeatoreos|Datos Aleatoreos|Total|
 |-------|-------|-------|-------|-------|
-|Crear Página|60||12|72|
-|Crear Post|67|||67|
+|Crear Página|60|0|12|72|
+|Crear Post|67|0|0|67|
 |Crear tag|4|50|0|54|
+|TOTAL|131|50|12|193|
