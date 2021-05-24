@@ -23,7 +23,7 @@
 |Crear Post con contenido y titulo alfanumérico y vacío|10|Debe crear un draft de post con el texto que contenga secuencias de caracteres tanto alfabéticos como numéricos y probabilidad de campos nulos. |A priori|Mockaroo|[4](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/4),[5](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/6)|
 |Crear Post con title Naughty|10|Debe crear un draft de post con el texto del title que contenga secuencias de caracteres tanto alfabéticos como numéricos y probabilidad de campos nulos. |A priori|Mockaroo|-----|
 |Crear Post con title con longitudes distintas de texto|10|Debe crear un draft de post con el texto del title que contenga secuencias de caracteres tanto alfabéticos como numéricos y probabilidad de campos nulos. |A priori|Mockaroo|-----|
-|Crear tag color input|25|Debe mostrar una previsualizacion del color del tag cuando se agregue un codigo hexadecimal valido|Aleatorio Dinamico|Mockaroo|[7](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/7)|
+|Crear tag color input|25|Debe mostrar una previsualizacion del color del tag cuando se agregue un codigo hexadecimal valido|Aleatorio Dinamico|Mockaroo|[Error 7](https://github.com/jmonterovalverdeMISO/MISO40103-Entrega7maSemana/issues/7)|
 |Crear tag color input error|25|Debe mostrar un mensaje de error cuando el color del tag no sea un codigo hexadecimal invalido |Aleatorio Dinamico|Mockaroo|-----|
 
 
